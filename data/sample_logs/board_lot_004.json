@@ -1,0 +1,272 @@
+[
+  {
+    "board_id":"board_lot_004_B001",
+    "board_type":"TYPE_C",
+    "test_step":"power",
+    "result":"FAIL",
+    "measurement":4.7596,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:00:00"
+  },
+  {
+    "board_id":"board_lot_004_B002",
+    "board_type":"TYPE_C",
+    "test_step":"continuity",
+    "result":"PASS",
+    "measurement":65.1755,
+    "unit":"ohm",
+    "timestamp":"2026-01-10 08:02:00"
+  },
+  {
+    "board_id":"board_lot_004_B003",
+    "board_type":"TYPE_A",
+    "test_step":"shorts",
+    "result":"PASS",
+    "measurement":62.1336,
+    "unit":"ohm",
+    "timestamp":"2026-01-10 08:03:00"
+  },
+  {
+    "board_id":"board_lot_004_B004",
+    "board_type":"TYPE_A",
+    "test_step":"boundary",
+    "result":"PASS",
+    "measurement":2.8198,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:05:00"
+  },
+  {
+    "board_id":"board_lot_004_B005",
+    "board_type":"TYPE_B",
+    "test_step":"functional",
+    "result":"PASS",
+    "measurement":0.8389,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:07:00"
+  },
+  {
+    "board_id":"board_lot_004_B006",
+    "board_type":"TYPE_C",
+    "test_step":"continuity",
+    "result":"PASS",
+    "measurement":16.3766,
+    "unit":"ohm",
+    "timestamp":"2026-01-10 08:12:00"
+  },
+  {
+    "board_id":"board_lot_004_B007",
+    "board_type":"TYPE_A",
+    "test_step":"power",
+    "result":"FAIL",
+    "measurement":1.5598,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:15:00"
+  },
+  {
+    "board_id":"board_lot_004_B008",
+    "board_type":"TYPE_B",
+    "test_step":"shorts",
+    "result":"FAIL",
+    "measurement":69.0614,
+    "unit":"ohm",
+    "timestamp":"2026-01-10 08:19:00"
+  },
+  {
+    "board_id":"board_lot_004_B009",
+    "board_type":"TYPE_A",
+    "test_step":"functional",
+    "result":"PASS",
+    "measurement":3.0021,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:21:00"
+  },
+  {
+    "board_id":"board_lot_004_B010",
+    "board_type":"TYPE_C",
+    "test_step":"continuity",
+    "result":"PASS",
+    "measurement":42.8378,
+    "unit":"ohm",
+    "timestamp":"2026-01-10 08:22:00"
+  },
+  {
+    "board_id":"board_lot_004_B011",
+    "board_type":"TYPE_A",
+    "test_step":"power",
+    "result":"PASS",
+    "measurement":0.0633,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:25:00"
+  },
+  {
+    "board_id":"board_lot_004_B012",
+    "board_type":"TYPE_B",
+    "test_step":"continuity",
+    "result":"PASS",
+    "measurement":36.2188,
+    "unit":"ohm",
+    "timestamp":"2026-01-10 08:29:00"
+  },
+  {
+    "board_id":"board_lot_004_B013",
+    "board_type":"TYPE_C",
+    "test_step":"shorts",
+    "result":"PASS",
+    "measurement":73.3795,
+    "unit":"ohm",
+    "timestamp":"2026-01-10 08:33:00"
+  },
+  {
+    "board_id":"board_lot_004_B014",
+    "board_type":"TYPE_C",
+    "test_step":"power",
+    "result":"PASS",
+    "measurement":2.3244,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:36:00"
+  },
+  {
+    "board_id":"board_lot_004_B015",
+    "board_type":"TYPE_B",
+    "test_step":"functional",
+    "result":"PASS",
+    "measurement":4.1537,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:41:00"
+  },
+  {
+    "board_id":"board_lot_004_B016",
+    "board_type":"TYPE_B",
+    "test_step":"boundary",
+    "result":"PASS",
+    "measurement":2.3235,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:42:00"
+  },
+  {
+    "board_id":"board_lot_004_B017",
+    "board_type":"TYPE_C",
+    "test_step":"boundary",
+    "result":"PASS",
+    "measurement":2.4715,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:47:00"
+  },
+  {
+    "board_id":"board_lot_004_B018",
+    "board_type":"TYPE_A",
+    "test_step":"boundary",
+    "result":"PASS",
+    "measurement":3.9892,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:50:00"
+  },
+  {
+    "board_id":"board_lot_004_B019",
+    "board_type":"TYPE_B",
+    "test_step":"power",
+    "result":"PASS",
+    "measurement":1.3813,
+    "unit":"V",
+    "timestamp":"2026-01-10 08:53:00"
+  },
+  {
+    "board_id":"board_lot_004_B020",
+    "board_type":"TYPE_C",
+    "test_step":"shorts",
+    "result":"FAIL",
+    "measurement":72.0075,
+    "unit":"ohm",
+    "timestamp":"2026-01-10 08:54:00"
+  },
+  {
+    "board_id":"board_lot_004_B021",
+    "board_type":"TYPE_C",
+    "test_step":"shorts",
+    "result":"PASS",
+    "measurement":64.5903,
+    "unit":"ohm",
+    "timestamp":"2026-01-10 08:58:00"
+  },
+  {
+    "board_id":"board_lot_004_B022",
+    "board_type":"TYPE_B",
+    "test_step":"continuity",
+    "result":"FAIL",
+    "measurement":22.1596,
+    "unit":"ohm",
+    "timestamp":"2026-01-10 09:02:00"
+  },
+  {
+    "board_id":"board_lot_004_B023",
+    "board_type":"TYPE_B",
+    "test_step":"power",
+    "result":"PASS",
+    "measurement":2.7674,
+    "unit":"V",
+    "timestamp":"2026-01-10 09:04:00"
+  },
+  {
+    "board_id":"board_lot_004_B024",
+    "board_type":"TYPE_B",
+    "test_step":"power",
+    "result":"PASS",
+    "measurement":3.5143,
+    "unit":"V",
+    "timestamp":"2026-01-10 09:07:00"
+  },
+  {
+    "board_id":"board_lot_004_B025",
+    "board_type":"TYPE_B",
+    "test_step":"functional",
+    "result":"PASS",
+    "measurement":3.6064,
+    "unit":"V",
+    "timestamp":"2026-01-10 09:10:00"
+  },
+  {
+    "board_id":"board_lot_004_B026",
+    "board_type":"TYPE_A",
+    "test_step":"power",
+    "result":"PASS",
+    "measurement":3.4508,
+    "unit":"V",
+    "timestamp":"2026-01-10 09:13:00"
+  },
+  {
+    "board_id":"board_lot_004_B027",
+    "board_type":"TYPE_A",
+    "test_step":"boundary",
+    "result":"PASS",
+    "measurement":2.9479,
+    "unit":"V",
+    "timestamp":"2026-01-10 09:15:00"
+  },
+  {
+    "board_id":"board_lot_004_B028",
+    "board_type":"TYPE_C",
+    "test_step":"functional",
+    "result":"PASS",
+    "measurement":4.1631,
+    "unit":"V",
+    "timestamp":"2026-01-10 09:20:00"
+  },
+  {
+    "board_id":"board_lot_004_B029",
+    "board_type":"TYPE_A",
+    "test_step":"functional",
+    "result":"FAIL",
+    "measurement":0.0707,
+    "unit":"V",
+    "timestamp":"2026-01-10 09:23:00"
+  },
+  {
+    "board_id":"board_lot_004_B030",
+    "board_type":"TYPE_A",
+    "test_step":"functional",
+    "result":"FAIL",
+    "measurement":0.2726,
+    "unit":"V",
+    "timestamp":"2026-01-10 09:28:00"
+  }
+]
