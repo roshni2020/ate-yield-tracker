@@ -3,9 +3,6 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
-*.db
-*.pdf
-output/
 .env
 *.egg-info/
 dist/
